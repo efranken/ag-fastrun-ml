@@ -8,7 +8,7 @@ That was too much.
 
 This uses only observable memory addresses (no middle man) and direct input to the game.  Much faster.
 
-<video src="test-run.mp4" controls width="700"></video>
+See [test-run.mp4](test-run.mp4)
 
 ## Quickstart
 
