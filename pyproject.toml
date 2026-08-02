@@ -1,0 +1,35 @@
+[project]
+name = "bhop-env"
+version = "0.1.0"
+description = "GoldSrc bunnyhop RL agent scaffold (PPO + BC via Stable-Baselines3/imitation)"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "gymnasium>=0.29",
+    "stable-baselines3>=2.2.1,<2.3",
+    "imitation>=1.0.1",
+    "pymem; sys_platform == 'win32'",
+    "py-goldsrc-demo",
+]
+
+# requires [tool.uv] package = true below, or uv only resolves deps
+# instead of building/installing bhop_env as a package.
+[project.scripts]
+bhop-train = "bhop_env.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.uv.sources]
+py-goldsrc-demo = { git = "https://github.com/rndtrash/py-goldsrc-demo" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

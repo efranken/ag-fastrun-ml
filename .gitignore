@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.claude/
+.vscode/
+.pytest_cache/
+docs/
+CLAUDE.md
+
+checkpoints/
+demos/
+*.zip
+models/
+
+#hehe
